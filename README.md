@@ -22,8 +22,8 @@ To write a program to predict the marks scored by a student using the simple lin
 ```
 /*
 Program to implement the simple linear regression model for predicting the marks scored.
-Developed by: Abhishek Kannan M
-RegisterNumber:212224040007
+Developed by: KANIYAN P
+RegisterNumber:212224060117
 */
 ```
 ```
